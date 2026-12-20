@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1B72CC"/>
+      <stop offset="100%" stop-color="#0B3D78"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Rounded-square badge background -->
+  <rect x="8" y="8" width="240" height="240" rx="48" fill="url(#bg)"/>
+  <rect x="8" y="8" width="240" height="240" rx="48" fill="none" stroke="#062a57" stroke-width="3" opacity="0.5"/>
+
+  <!-- LEFT: bold simplified connector (two thick pins + body) -->
+  <g fill="#FFFFFF">
+    <rect x="44" y="116" width="58" height="64" rx="12"/>
+    <rect x="58" y="92" width="14" height="30" rx="6"/>
+    <rect x="86" y="92" width="14" height="30" rx="6"/>
+  </g>
+
+  <!-- CENTER-RIGHT: single bold signal/data step, thick strokes only,
+       no small dots or thin details so it survives down to 16px -->
+  <path d="M 102 152
+           L 146 152
+           L 146 100
+           L 188 100
+           L 188 152
+           L 214 152"
+        fill="none"
+        stroke="#FFFFFF"
+        stroke-width="22"
+        stroke-linecap="round"
+        stroke-linejoin="round"/>
+</svg>
